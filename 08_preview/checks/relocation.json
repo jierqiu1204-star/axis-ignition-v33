@@ -1,0 +1,280 @@
+{
+  "S01_Reveal.blend": [
+    1,
+    60,
+    60,
+    "CAM    |    S01 / Reveal",
+    1223
+  ],
+  "S02_Iris.blend": [
+    61,
+    180,
+    60,
+    "CAM    |    S02 / Iris",
+    1223
+  ],
+  "S03_Flux.blend": [
+    181,
+    310,
+    60,
+    "CAM    |    S03 / Flux",
+    1223
+  ],
+  "S04_Release.blend": [
+    311,
+    470,
+    60,
+    "CAM    |    S04 / Release",
+    1223
+  ],
+  "S05_Unseal.blend": [
+    471,
+    600,
+    60,
+    "CAM    |    S05 / Unseal",
+    1223
+  ],
+  "S06_Pulse.blend": [
+    601,
+    735,
+    60,
+    "CAM    |    S06 / Pulse",
+    1223
+  ],
+  "S07_Equilibrium.blend": [
+    736,
+    935,
+    60,
+    "CAM    |    S07 / Equilibrium",
+    1223
+  ],
+  "S08_Optics.blend": [
+    936,
+    1055,
+    60,
+    "CAM    |    S08 / Optics",
+    1223
+  ],
+  "S09_Return.blend": [
+    1056,
+    1090,
+    60,
+    "CAM    |    S09 / Return",
+    1223
+  ],
+  "S10_Seat.blend": [
+    1091,
+    1180,
+    60,
+    "CAM    |    S10 / Seat",
+    1223
+  ],
+  "S11_Couple.blend": [
+    1181,
+    1245,
+    60,
+    "CAM    |    S11 / Couple",
+    1223
+  ],
+  "S12_Torque.blend": [
+    1246,
+    1355,
+    60,
+    "CAM    |    S12 / Torque",
+    1223
+  ],
+  "S13_Flight.blend": [
+    1356,
+    1620,
+    60,
+    "CAM    |    S13 / Flight",
+    1223
+  ],
+  "S01_Reveal_baked.blend": [
+    1,
+    60,
+    60,
+    "CAM    |    S01 / Reveal",
+    1223
+  ],
+  "S02_Iris_baked.blend": [
+    61,
+    180,
+    60,
+    "CAM    |    S02 / Iris",
+    1223
+  ],
+  "S03_Flux_baked.blend": [
+    181,
+    310,
+    60,
+    "CAM    |    S03 / Flux",
+    1223
+  ],
+  "S04_Release_baked.blend": [
+    311,
+    470,
+    60,
+    "CAM    |    S04 / Release",
+    1223
+  ],
+  "S05_Unseal_baked.blend": [
+    471,
+    600,
+    60,
+    "CAM    |    S05 / Unseal",
+    1223
+  ],
+  "S06_Pulse_baked.blend": [
+    601,
+    735,
+    60,
+    "CAM    |    S06 / Pulse",
+    1223
+  ],
+  "S07_Equilibrium_baked.blend": [
+    736,
+    935,
+    60,
+    "CAM    |    S07 / Equilibrium",
+    1223
+  ],
+  "S08_Optics_baked.blend": [
+    936,
+    1055,
+    60,
+    "CAM    |    S08 / Optics",
+    1223
+  ],
+  "S09_Return_baked.blend": [
+    1056,
+    1090,
+    60,
+    "CAM    |    S09 / Return",
+    1223
+  ],
+  "S10_Seat_baked.blend": [
+    1091,
+    1180,
+    60,
+    "CAM    |    S10 / Seat",
+    1223
+  ],
+  "S11_Couple_baked.blend": [
+    1181,
+    1245,
+    60,
+    "CAM    |    S11 / Couple",
+    1223
+  ],
+  "S12_Torque_baked.blend": [
+    1246,
+    1355,
+    60,
+    "CAM    |    S12 / Torque",
+    1223
+  ],
+  "S13_Flight_baked.blend": [
+    1356,
+    1620,
+    60,
+    "CAM    |    S13 / Flight",
+    1223
+  ],
+  "AXIS_IGNITION_Edit.blend": [
+    [
+      "S01   /   REVEAL",
+      "//../04_render/S01/",
+      1,
+      60
+    ],
+    [
+      "S02   /   IRIS",
+      "//../04_render/S02/",
+      61,
+      180
+    ],
+    [
+      "S03   /   FLUX",
+      "//../04_render/S03/",
+      181,
+      310
+    ],
+    [
+      "S04   /   RELEASE",
+      "//../04_render/S04/",
+      311,
+      470
+    ],
+    [
+      "S05   /   UNSEAL",
+      "//../04_render/S05/",
+      471,
+      600
+    ],
+    [
+      "S06   /   PULSE",
+      "//../04_render/S06/",
+      601,
+      735
+    ],
+    [
+      "S07   /   EQUILIBRIUM",
+      "//../04_render/S07/",
+      736,
+      935
+    ],
+    [
+      "S08   /   OPTICS",
+      "//../04_render/S08/",
+      936,
+      1055
+    ],
+    [
+      "S09   /   RETURN",
+      "//../04_render/S09/",
+      1056,
+      1090
+    ],
+    [
+      "S10   /   SEAT",
+      "//../04_render/S10/",
+      1091,
+      1180
+    ],
+    [
+      "S11   /   COUPLE",
+      "//../04_render/S11/",
+      1181,
+      1245
+    ],
+    [
+      "S12   /   TORQUE",
+      "//../04_render/S12/",
+      1246,
+      1355
+    ],
+    [
+      "S13   /   FLIGHT",
+      "//../04_render/S13/",
+      1356,
+      1620
+    ],
+    [
+      "BED    /    Tonal pulse",
+      "//../06_audio/01_Harmonics.wav"
+    ],
+    [
+      "FX    /    Lift and air",
+      "//../06_audio/02_Rails.wav"
+    ],
+    [
+      "FX    /    Mechanical locks",
+      "//../06_audio/03_Latches.wav"
+    ],
+    [
+      "FX    /    Power on",
+      "//../06_audio/04_Signal.wav"
+    ]
+  ]
+}

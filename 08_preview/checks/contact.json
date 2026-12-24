@@ -1,0 +1,331 @@
+{
+  "frames": 1620,
+  "stations": 4,
+  "interface_checks": 12960,
+  "tolerance": 2e-06,
+  "units": "Blender scene units, axial distance positive when separated",
+  "expected_contact_frames": {
+    "hub": [
+      [
+        1,
+        258
+      ],
+      [
+        1281,
+        1620
+      ]
+    ],
+    "mount": [
+      [
+        1,
+        401
+      ],
+      [
+        1239,
+        1620
+      ]
+    ]
+  },
+  "stations_data": [
+    {
+      "hub": {
+        "frames": 598,
+        "max_seated_z": 9.5367431640625e-07,
+        "max_seated_xy": 4.915124923727108e-07,
+        "min_signed_axial_gap": -9.5367431640625e-07,
+        "min_open_gap": 5.888938903808594e-05,
+        "contact_radial_width": 0.028000003950501118
+      },
+      "mount": {
+        "frames": 783,
+        "max_seated_z": 7.152557373046875e-07,
+        "max_seated_xy": 7.539457464619588e-07,
+        "min_signed_axial_gap": -7.152557373046875e-07,
+        "min_open_gap": 4.887580871582031e-05,
+        "contact_radial_width": 0.026000008483813467
+      },
+      "min_socket_floor_clearance": 0.006499052047729492,
+      "min_bore_radial_clearance": 0.0018616934083737977,
+      "max_pin_axis_offset": 7.152557373046875e-07,
+      "lock_contact_error": 0
+    },
+    {
+      "hub": {
+        "frames": 598,
+        "max_seated_z": 7.152557373046875e-07,
+        "max_seated_xy": 4.76837158203125e-07,
+        "min_signed_axial_gap": -7.152557373046875e-07,
+        "min_open_gap": 5.888938903808594e-05,
+        "contact_radial_width": 0.028000003950501118
+      },
+      "mount": {
+        "frames": 783,
+        "max_seated_z": 7.152557373046875e-07,
+        "max_seated_xy": 7.251217997429632e-07,
+        "min_signed_axial_gap": -7.152557373046875e-07,
+        "min_open_gap": 4.887580871582031e-05,
+        "contact_radial_width": 0.026000008483813467
+      },
+      "min_socket_floor_clearance": 0.006499052047729492,
+      "min_bore_radial_clearance": 0.0018616827747153656,
+      "max_pin_axis_offset": 7.251217997429632e-07,
+      "lock_contact_error": 0
+    },
+    {
+      "hub": {
+        "frames": 598,
+        "max_seated_z": 9.5367431640625e-07,
+        "max_seated_xy": 4.915124923727108e-07,
+        "min_signed_axial_gap": -9.5367431640625e-07,
+        "min_open_gap": 5.888938903808594e-05,
+        "contact_radial_width": 0.028000003950501118
+      },
+      "mount": {
+        "frames": 783,
+        "max_seated_z": 9.5367431640625e-07,
+        "max_seated_xy": 9.610960183499514e-07,
+        "min_signed_axial_gap": -9.5367431640625e-07,
+        "min_open_gap": 4.887580871582031e-05,
+        "contact_radial_width": 0.026000008483813467
+      },
+      "min_socket_floor_clearance": 0.006498813629150391,
+      "min_bore_radial_clearance": 0.0018616934083737977,
+      "max_pin_axis_offset": 7.152557373046875e-07,
+      "lock_contact_error": 0
+    },
+    {
+      "hub": {
+        "frames": 598,
+        "max_seated_z": 9.5367431640625e-07,
+        "max_seated_xy": 4.915124923727108e-07,
+        "min_signed_axial_gap": -9.5367431640625e-07,
+        "min_open_gap": 5.888938903808594e-05,
+        "contact_radial_width": 0.028000003950501118
+      },
+      "mount": {
+        "frames": 783,
+        "max_seated_z": 9.5367431640625e-07,
+        "max_seated_xy": 5.960464477539062e-07,
+        "min_signed_axial_gap": -9.5367431640625e-07,
+        "min_open_gap": 4.887580871582031e-05,
+        "contact_radial_width": 0.026000008483813467
+      },
+      "min_socket_floor_clearance": 0.006499052047729492,
+      "min_bore_radial_clearance": 0.001861692640777804,
+      "max_pin_axis_offset": 7.152557373046875e-07,
+      "lock_contact_error": 0
+    }
+  ],
+  "samples": {
+    "1": [
+      {
+        "station": 1,
+        "hub": 0.0,
+        "mount": 0.0,
+        "pin_depth": 0.027499914169311523,
+        "clamp": 0.0
+      },
+      {
+        "station": 2,
+        "hub": 0.0,
+        "mount": 0.0,
+        "pin_depth": 0.027499914169311523,
+        "clamp": 0.0
+      },
+      {
+        "station": 3,
+        "hub": 0.0,
+        "mount": 0.0,
+        "pin_depth": 0.027499914169311523,
+        "clamp": 0.0
+      },
+      {
+        "station": 4,
+        "hub": 0.0,
+        "mount": 0.0,
+        "pin_depth": 0.027499914169311523,
+        "clamp": 0.0
+      }
+    ],
+    "181": [
+      {
+        "station": 1,
+        "hub": 0.0,
+        "mount": 0.0,
+        "pin_depth": 0.027499914169311523,
+        "clamp": 0.0
+      },
+      {
+        "station": 2,
+        "hub": 0.0,
+        "mount": 0.0,
+        "pin_depth": 0.027499914169311523,
+        "clamp": 0.0
+      },
+      {
+        "station": 3,
+        "hub": 0.0,
+        "mount": 0.0,
+        "pin_depth": 0.027499914169311523,
+        "clamp": 0.0
+      },
+      {
+        "station": 4,
+        "hub": 0.0,
+        "mount": 0.0,
+        "pin_depth": 0.027499914169311523,
+        "clamp": 0.0
+      }
+    ],
+    "1239": [
+      {
+        "station": 1,
+        "hub": 0.6903896331787109,
+        "mount": 0.0,
+        "pin_depth": -0.9078896045684814,
+        "clamp": 0.24499988555908203
+      },
+      {
+        "station": 2,
+        "hub": 0.6903896331787109,
+        "mount": 0.0,
+        "pin_depth": -0.9078896045684814,
+        "clamp": 0.24499988555908203
+      },
+      {
+        "station": 3,
+        "hub": 0.6903896331787109,
+        "mount": 0.0,
+        "pin_depth": -0.9078896045684814,
+        "clamp": 0.24499988555908203
+      },
+      {
+        "station": 4,
+        "hub": 0.6903896331787109,
+        "mount": 0.0,
+        "pin_depth": -0.9078896045684814,
+        "clamp": 0.24499988555908203
+      }
+    ],
+    "1281": [
+      {
+        "station": 1,
+        "hub": 0.0,
+        "mount": 0.0,
+        "pin_depth": -0.2174999713897705,
+        "clamp": 0.24499988555908203
+      },
+      {
+        "station": 2,
+        "hub": 0.0,
+        "mount": 0.0,
+        "pin_depth": -0.2174999713897705,
+        "clamp": 0.24499988555908203
+      },
+      {
+        "station": 3,
+        "hub": 0.0,
+        "mount": 0.0,
+        "pin_depth": -0.2174999713897705,
+        "clamp": 0.24499988555908203
+      },
+      {
+        "station": 4,
+        "hub": 0.0,
+        "mount": 0.0,
+        "pin_depth": -0.2174999713897705,
+        "clamp": 0.24499988555908203
+      }
+    ],
+    "1321": [
+      {
+        "station": 1,
+        "hub": 0.0,
+        "mount": 0.0,
+        "pin_depth": 0.027499914169311523,
+        "clamp": 0.0
+      },
+      {
+        "station": 2,
+        "hub": 0.0,
+        "mount": 0.0,
+        "pin_depth": 0.027499914169311523,
+        "clamp": 0.0
+      },
+      {
+        "station": 3,
+        "hub": 0.0,
+        "mount": 0.0,
+        "pin_depth": 0.027499914169311523,
+        "clamp": 0.0
+      },
+      {
+        "station": 4,
+        "hub": 0.0,
+        "mount": 0.0,
+        "pin_depth": 0.027499914169311523,
+        "clamp": 0.0
+      }
+    ],
+    "1431": [
+      {
+        "station": 1,
+        "hub": 4.76837158203125e-07,
+        "mount": -2.384185791015625e-07,
+        "pin_depth": 0.027499675750732422,
+        "clamp": 0.0
+      },
+      {
+        "station": 2,
+        "hub": 4.76837158203125e-07,
+        "mount": -2.384185791015625e-07,
+        "pin_depth": 0.027499675750732422,
+        "clamp": 0.0
+      },
+      {
+        "station": 3,
+        "hub": 4.76837158203125e-07,
+        "mount": -2.384185791015625e-07,
+        "pin_depth": 0.027499675750732422,
+        "clamp": 0.0
+      },
+      {
+        "station": 4,
+        "hub": 2.384185791015625e-07,
+        "mount": -2.384185791015625e-07,
+        "pin_depth": 0.027499914169311523,
+        "clamp": 0.0
+      }
+    ],
+    "1620": [
+      {
+        "station": 1,
+        "hub": 0.0,
+        "mount": 0.0,
+        "pin_depth": 0.027499675750732422,
+        "clamp": 0.0
+      },
+      {
+        "station": 2,
+        "hub": 0.0,
+        "mount": 0.0,
+        "pin_depth": 0.027499675750732422,
+        "clamp": 0.0
+      },
+      {
+        "station": 3,
+        "hub": 0.0,
+        "mount": 0.0,
+        "pin_depth": 0.027499675750732422,
+        "clamp": 0.0
+      },
+      {
+        "station": 4,
+        "hub": 0.0,
+        "mount": 0.0,
+        "pin_depth": 0.027499675750732422,
+        "clamp": 0.0
+      }
+    ]
+  }
+}

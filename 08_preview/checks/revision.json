@@ -1,0 +1,223 @@
+[
+  {
+    "shot": "S01",
+    "source_sha256": "b0e1d43c9973cc3449cd27299adee574f606c84b9ca5ddbf54e305266352a1d4",
+    "original_sha256": "7b781e03e264094bb52ef48d3ccbe134093b70296fb93ea98b463d8d58572929",
+    "interval": [
+      1,
+      60
+    ],
+    "fps": 60,
+    "stations": 4,
+    "rig_bones": 6,
+    "fit_margins": [
+      0.01366194909843091,
+      0.0282334206374912,
+      0.013563177162904992
+    ]
+  },
+  {
+    "shot": "S02",
+    "source_sha256": "5b61567fcfe5e18cccd0fd68bfa34da989aec2ffe3c18af061d019606279eb07",
+    "original_sha256": "48107260e96418e95c5f54305d94fe91b3b6675d1e46e3287b8dbce32e92cfb8",
+    "interval": [
+      61,
+      180
+    ],
+    "fps": 60,
+    "stations": 4,
+    "rig_bones": 6,
+    "fit_margins": [
+      0.01366194909843091,
+      0.0282334206374912,
+      0.013563177162904992
+    ]
+  },
+  {
+    "shot": "S03",
+    "source_sha256": "7da43181ee91faeacae1f5dac350a79ed5fdbd7d1700c9efbf9e00b9d7434909",
+    "original_sha256": "c9cd56ab1eafff440e6edaad979a006d42676663531958a242a87822b1a2e1b2",
+    "interval": [
+      181,
+      310
+    ],
+    "fps": 60,
+    "stations": 4,
+    "rig_bones": 6,
+    "fit_margins": [
+      0.01366194909843091,
+      0.0282334206374912,
+      0.013563177162904992
+    ]
+  },
+  {
+    "shot": "S04",
+    "source_sha256": "aa1adfffc2b43c20c23f558c238fec5f1a3729b7d7c2cd97feb28cc5bd2ffd99",
+    "original_sha256": "a1e4387e535d9c2a7707f9287b00f6a2faabd8c141f9c4ee53a8b39fcfa194e1",
+    "interval": [
+      311,
+      470
+    ],
+    "fps": 60,
+    "stations": 4,
+    "rig_bones": 6,
+    "fit_margins": [
+      0.01366194909843091,
+      0.0282334206374912,
+      0.013563177162904992
+    ]
+  },
+  {
+    "shot": "S05",
+    "source_sha256": "40798d786363d3715e1866f2524fdfdecb3f905df4e84e10a21da61e3dab428a",
+    "original_sha256": "94fdfa64b98dbd377d9301f026add915b38770bc0b646f8bf89d1a0767c7b020",
+    "interval": [
+      471,
+      600
+    ],
+    "fps": 60,
+    "stations": 4,
+    "rig_bones": 6,
+    "fit_margins": [
+      0.01366194909843091,
+      0.0282334206374912,
+      0.013563177162904992
+    ]
+  },
+  {
+    "shot": "S06",
+    "source_sha256": "89020f8630ec1a465c78631fe4ee5b9c69e392e6cdb396d8b80afba00f2b00cb",
+    "original_sha256": "a73663f2f296baf4d29fc60109434e3ad4aaa378de3624ab41e2dca5c6fd3011",
+    "interval": [
+      601,
+      735
+    ],
+    "fps": 60,
+    "stations": 4,
+    "rig_bones": 6,
+    "fit_margins": [
+      0.01366194909843091,
+      0.0282334206374912,
+      0.013563177162904992
+    ]
+  },
+  {
+    "shot": "S07",
+    "source_sha256": "744cdc0296fc794baf1a19f830588feb06bfffa47dbafce5a41c8c93e9a6ee58",
+    "original_sha256": "c598b5041aca0dfe2881e1c9bcfdaa2374dc98129fc0a82a635d5d7061daa8fa",
+    "interval": [
+      736,
+      935
+    ],
+    "fps": 60,
+    "stations": 4,
+    "rig_bones": 6,
+    "fit_margins": [
+      0.01366194909843091,
+      0.0282334206374912,
+      0.013563177162904992
+    ]
+  },
+  {
+    "shot": "S08",
+    "source_sha256": "88efb6732a84d632d96188ca6853dff555ef83297d20e099132d23caa186c735",
+    "original_sha256": "836024b9fd3274d06645aefa4e7454b8f3402ceab04c3bad39c29190b563bb3e",
+    "interval": [
+      936,
+      1055
+    ],
+    "fps": 60,
+    "stations": 4,
+    "rig_bones": 6,
+    "fit_margins": [
+      0.01366194909843091,
+      0.0282334206374912,
+      0.013563177162904992
+    ]
+  },
+  {
+    "shot": "S09",
+    "source_sha256": "44a0027e2141c77e1f8a96823460081dcc11226a01d1f943b36bdea36c031303",
+    "original_sha256": "6651762c3d6195926992c81e294a1dd5276163764e6aa6be4d72cd3492a6ce83",
+    "interval": [
+      1056,
+      1090
+    ],
+    "fps": 60,
+    "stations": 4,
+    "rig_bones": 6,
+    "fit_margins": [
+      0.01366194909843091,
+      0.0282334206374912,
+      0.013563177162904992
+    ]
+  },
+  {
+    "shot": "S10",
+    "source_sha256": "41c1fee62e648ad1ed359400389669fa54892591c0b78eb05806e95dd5c73e2c",
+    "original_sha256": "97694477fa1c6b1ea8977a7bcf96f8a3c49418326cfc45ab0d0610092bcbd806",
+    "interval": [
+      1091,
+      1180
+    ],
+    "fps": 60,
+    "stations": 4,
+    "rig_bones": 6,
+    "fit_margins": [
+      0.01366194909843091,
+      0.0282334206374912,
+      0.013563177162904992
+    ]
+  },
+  {
+    "shot": "S11",
+    "source_sha256": "931a24686ed179cfa115c93eea7001402310630228fd12427cc8e481528b54c9",
+    "original_sha256": "b7d4f288ad236a67995c83dce156b25a4cf39197b941f023c0cd0b4946447a61",
+    "interval": [
+      1181,
+      1245
+    ],
+    "fps": 60,
+    "stations": 4,
+    "rig_bones": 6,
+    "fit_margins": [
+      0.01366194909843091,
+      0.0282334206374912,
+      0.013563177162904992
+    ]
+  },
+  {
+    "shot": "S12",
+    "source_sha256": "d40d19fa0f0534737920cfbbe1e8dfa79e0aceb5326e5857311a324f4db0171d",
+    "original_sha256": "606475653b9decef286be2e5079c617705fc6e573ea3c2847a51109a501e9cd7",
+    "interval": [
+      1246,
+      1355
+    ],
+    "fps": 60,
+    "stations": 4,
+    "rig_bones": 6,
+    "fit_margins": [
+      0.01366194909843091,
+      0.0282334206374912,
+      0.013563177162904992
+    ]
+  },
+  {
+    "shot": "S13",
+    "source_sha256": "e3eef0f56b70877c298a0684045ee90727d636f967519a2a6508a260a9780848",
+    "original_sha256": "5feec2a21337cae86f377abc8f4393b4019975cf52bc1e57f7c6237ceb60af26",
+    "interval": [
+      1356,
+      1620
+    ],
+    "fps": 60,
+    "stations": 4,
+    "rig_bones": 6,
+    "fit_margins": [
+      0.01366194909843091,
+      0.0282334206374912,
+      0.013563177162904992
+    ]
+  }
+]

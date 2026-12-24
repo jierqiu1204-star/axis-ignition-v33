@@ -1,0 +1,80 @@
+{
+  "S01": {
+    "frame_count": 60,
+    "min_frame_correlation": 0.9997683820788019,
+    "mean_frame_correlation": 0.9998732347523976,
+    "average_difference": 0.45163644547325105
+  },
+  "S02": {
+    "frame_count": 120,
+    "min_frame_correlation": 0.9992550402273255,
+    "mean_frame_correlation": 0.999587108012728,
+    "average_difference": 0.5804655349794239
+  },
+  "S03": {
+    "frame_count": 130,
+    "min_frame_correlation": 0.9998431881251302,
+    "mean_frame_correlation": 0.9999066803989394,
+    "average_difference": 0.5954534662867996
+  },
+  "S04": {
+    "frame_count": 160,
+    "min_frame_correlation": 0.999693100405469,
+    "mean_frame_correlation": 0.9998454638581175,
+    "average_difference": 0.45681544174382716
+  },
+  "S05": {
+    "frame_count": 130,
+    "min_frame_correlation": 0.9997490166936058,
+    "mean_frame_correlation": 0.9998617178712965,
+    "average_difference": 0.5368159425451092
+  },
+  "S06": {
+    "frame_count": 135,
+    "min_frame_correlation": 0.9998241365357141,
+    "mean_frame_correlation": 0.9998868218787735,
+    "average_difference": 0.6385345221764975
+  },
+  "S07": {
+    "frame_count": 200,
+    "min_frame_correlation": 0.9997159384566745,
+    "mean_frame_correlation": 0.9998156213400304,
+    "average_difference": 0.42868055555555556
+  },
+  "S08": {
+    "frame_count": 120,
+    "min_frame_correlation": 0.9993200201611624,
+    "mean_frame_correlation": 0.9995577355072451,
+    "average_difference": 0.5446180555555555
+  },
+  "S09": {
+    "frame_count": 35,
+    "min_frame_correlation": 0.9996700484249782,
+    "mean_frame_correlation": 0.9997953351822089,
+    "average_difference": 0.48720238095238094
+  },
+  "S10": {
+    "frame_count": 90,
+    "min_frame_correlation": 0.9997679655801546,
+    "mean_frame_correlation": 0.9998611404738148,
+    "average_difference": 0.5420481824417009
+  },
+  "S11": {
+    "frame_count": 65,
+    "min_frame_correlation": 0.9998346272104455,
+    "mean_frame_correlation": 0.9998684437259927,
+    "average_difference": 0.471877967711301
+  },
+  "S12": {
+    "frame_count": 110,
+    "min_frame_correlation": 0.9998094240894229,
+    "mean_frame_correlation": 0.9998923887343278,
+    "average_difference": 0.5629261363636363
+  },
+  "S13": {
+    "frame_count": 265,
+    "min_frame_correlation": 0.9996559375701829,
+    "mean_frame_correlation": 0.9997711096179994,
+    "average_difference": 0.4546754891684137
+  }
+}

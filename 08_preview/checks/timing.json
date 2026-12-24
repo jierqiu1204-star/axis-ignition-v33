@@ -1,0 +1,152 @@
+{
+  "master": {
+    "frame_count": 1620,
+    "start": 0,
+    "end_exclusive": 27.0,
+    "time_base": "1/60000",
+    "duration_per_frame": "1/60",
+    "all_timestamps_exact": true,
+    "nonempty_video_packets": 1620,
+    "bytes_per_frame_min": 8152
+  },
+  "preview": {
+    "frame_count": 1620,
+    "start": 0,
+    "end_exclusive": 27.0,
+    "time_base": "1/60000",
+    "duration_per_frame": "1/60",
+    "all_timestamps_exact": true,
+    "nonempty_video_packets": 1620,
+    "bytes_per_frame_min": 825
+  },
+  "S01": {
+    "frame_count": 60,
+    "start": 0,
+    "end_exclusive": 1.0,
+    "time_base": "1/60000",
+    "duration_per_frame": "1/60",
+    "all_timestamps_exact": true,
+    "nonempty_video_packets": 60,
+    "bytes_per_frame_min": 672
+  },
+  "S02": {
+    "frame_count": 120,
+    "start": 0,
+    "end_exclusive": 2.0,
+    "time_base": "1/60000",
+    "duration_per_frame": "1/60",
+    "all_timestamps_exact": true,
+    "nonempty_video_packets": 120,
+    "bytes_per_frame_min": 1165
+  },
+  "S03": {
+    "frame_count": 130,
+    "start": 0,
+    "end_exclusive": 2.1666666666666665,
+    "time_base": "1/60000",
+    "duration_per_frame": "1/60",
+    "all_timestamps_exact": true,
+    "nonempty_video_packets": 130,
+    "bytes_per_frame_min": 1051
+  },
+  "S04": {
+    "frame_count": 160,
+    "start": 0,
+    "end_exclusive": 2.6666666666666665,
+    "time_base": "1/60000",
+    "duration_per_frame": "1/60",
+    "all_timestamps_exact": true,
+    "nonempty_video_packets": 160,
+    "bytes_per_frame_min": 864
+  },
+  "S05": {
+    "frame_count": 130,
+    "start": 0,
+    "end_exclusive": 2.1666666666666665,
+    "time_base": "1/60000",
+    "duration_per_frame": "1/60",
+    "all_timestamps_exact": true,
+    "nonempty_video_packets": 130,
+    "bytes_per_frame_min": 1605
+  },
+  "S06": {
+    "frame_count": 135,
+    "start": 0,
+    "end_exclusive": 2.25,
+    "time_base": "1/60000",
+    "duration_per_frame": "1/60",
+    "all_timestamps_exact": true,
+    "nonempty_video_packets": 135,
+    "bytes_per_frame_min": 1780
+  },
+  "S07": {
+    "frame_count": 200,
+    "start": 0,
+    "end_exclusive": 3.3333333333333335,
+    "time_base": "1/60000",
+    "duration_per_frame": "1/60",
+    "all_timestamps_exact": true,
+    "nonempty_video_packets": 200,
+    "bytes_per_frame_min": 924
+  },
+  "S08": {
+    "frame_count": 120,
+    "start": 0,
+    "end_exclusive": 2.0,
+    "time_base": "1/60000",
+    "duration_per_frame": "1/60",
+    "all_timestamps_exact": true,
+    "nonempty_video_packets": 120,
+    "bytes_per_frame_min": 1028
+  },
+  "S09": {
+    "frame_count": 35,
+    "start": 0,
+    "end_exclusive": 0.5833333333333334,
+    "time_base": "1/60000",
+    "duration_per_frame": "1/60",
+    "all_timestamps_exact": true,
+    "nonempty_video_packets": 35,
+    "bytes_per_frame_min": 1654
+  },
+  "S10": {
+    "frame_count": 90,
+    "start": 0,
+    "end_exclusive": 1.5,
+    "time_base": "1/60000",
+    "duration_per_frame": "1/60",
+    "all_timestamps_exact": true,
+    "nonempty_video_packets": 90,
+    "bytes_per_frame_min": 705
+  },
+  "S11": {
+    "frame_count": 65,
+    "start": 0,
+    "end_exclusive": 1.0833333333333333,
+    "time_base": "1/60000",
+    "duration_per_frame": "1/60",
+    "all_timestamps_exact": true,
+    "nonempty_video_packets": 65,
+    "bytes_per_frame_min": 1393
+  },
+  "S12": {
+    "frame_count": 110,
+    "start": 0,
+    "end_exclusive": 1.8333333333333333,
+    "time_base": "1/60000",
+    "duration_per_frame": "1/60",
+    "all_timestamps_exact": true,
+    "nonempty_video_packets": 110,
+    "bytes_per_frame_min": 1864
+  },
+  "S13": {
+    "frame_count": 265,
+    "start": 0,
+    "end_exclusive": 4.416666666666667,
+    "time_base": "1/60000",
+    "duration_per_frame": "1/60",
+    "all_timestamps_exact": true,
+    "nonempty_video_packets": 265,
+    "bytes_per_frame_min": 1417
+  }
+}

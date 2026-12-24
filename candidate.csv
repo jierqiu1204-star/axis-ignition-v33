@@ -1,0 +1,2 @@
+﻿作品,版本,类别,镜头数,片长秒,软件,分辨率,帧率,引擎,本机渲染,采样,色彩,外部后期,剪辑,音频,成片,固定价美元
+点火 / AXIS IGNITION,3.3,商业广告类 / 无人机分解与重组,13,27,Blender 5.3.1,1920x1080,60,Cycles（工程默认 CPU）,Apple Metal,16,AgX / Medium High Contrast / -0.35 EV,FFmpeg 用于序列编码和技术核对。没有 AE、PR 或达芬奇外部工程。,Blender VSE / Standard / sRGB,48 kHz 24 bit 四分轨与总混，成片 AAC 立体声,07_output/AXIS_IGNITION.mp4,80

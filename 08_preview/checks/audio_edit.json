@@ -1,0 +1,143 @@
+{
+  "master": {
+    "expected_samples": 1296000,
+    "raw_decoded_samples": 1296384,
+    "ffmpeg_tail_delta_samples": 384,
+    "compared_samples": 1296000,
+    "correlation": 0.9997907230913667,
+    "offset_samples": 0,
+    "peak": 0.8126821517944336,
+    "LUFS": -16.0,
+    "LRA": 2.9,
+    "dBTP": -1.8
+  },
+  "proxy": {
+    "expected_samples": 1296000,
+    "raw_decoded_samples": 1296384,
+    "ffmpeg_tail_delta_samples": 384,
+    "compared_samples": 1296000,
+    "correlation": 0.9993665091048644,
+    "offset_samples": 0,
+    "peak": 0.8157532215118408,
+    "LUFS": -16.0,
+    "LRA": 2.9,
+    "dBTP": -1.8
+  },
+  "S01": {
+    "expected_samples": 48000,
+    "raw_decoded_samples": 48128,
+    "ffmpeg_tail_delta_samples": 128,
+    "compared_samples": 48000,
+    "correlation": 0.9995953219056467,
+    "offset_samples": 0,
+    "peak": 0.37220895290374756
+  },
+  "S02": {
+    "expected_samples": 96000,
+    "raw_decoded_samples": 96256,
+    "ffmpeg_tail_delta_samples": 256,
+    "compared_samples": 96000,
+    "correlation": 0.9988486459755164,
+    "offset_samples": 0,
+    "peak": 0.793735921382904
+  },
+  "S03": {
+    "expected_samples": 104000,
+    "raw_decoded_samples": 104448,
+    "ffmpeg_tail_delta_samples": 448,
+    "compared_samples": 104000,
+    "correlation": 0.9987942922730152,
+    "offset_samples": 0,
+    "peak": 0.7969936728477478
+  },
+  "S04": {
+    "expected_samples": 128000,
+    "raw_decoded_samples": 128000,
+    "ffmpeg_tail_delta_samples": 0,
+    "compared_samples": 128000,
+    "correlation": 0.9994426473172149,
+    "offset_samples": 0,
+    "peak": 0.8043887615203857
+  },
+  "S05": {
+    "expected_samples": 104000,
+    "raw_decoded_samples": 104448,
+    "ffmpeg_tail_delta_samples": 448,
+    "compared_samples": 104000,
+    "correlation": 0.9992016601115059,
+    "offset_samples": 0,
+    "peak": 0.8445922136306763
+  },
+  "S06": {
+    "expected_samples": 108000,
+    "raw_decoded_samples": 108544,
+    "ffmpeg_tail_delta_samples": 544,
+    "compared_samples": 108000,
+    "correlation": 0.9995916171170347,
+    "offset_samples": 0,
+    "peak": 0.6429327726364136
+  },
+  "S07": {
+    "expected_samples": 160000,
+    "raw_decoded_samples": 160768,
+    "ffmpeg_tail_delta_samples": 768,
+    "compared_samples": 160000,
+    "correlation": 0.9978703076499449,
+    "offset_samples": 0,
+    "peak": 0.9935095310211182
+  },
+  "S08": {
+    "expected_samples": 96000,
+    "raw_decoded_samples": 96256,
+    "ffmpeg_tail_delta_samples": 256,
+    "compared_samples": 96000,
+    "correlation": 0.9989945602813584,
+    "offset_samples": 0,
+    "peak": 0.8176782727241516
+  },
+  "S09": {
+    "expected_samples": 28000,
+    "raw_decoded_samples": 28672,
+    "ffmpeg_tail_delta_samples": 672,
+    "compared_samples": 28000,
+    "correlation": 0.9985349161798677,
+    "offset_samples": 0,
+    "peak": 0.41535618901252747
+  },
+  "S10": {
+    "expected_samples": 72000,
+    "raw_decoded_samples": 72704,
+    "ffmpeg_tail_delta_samples": 704,
+    "compared_samples": 72000,
+    "correlation": 0.9987914095556055,
+    "offset_samples": 0,
+    "peak": 0.7688245177268982
+  },
+  "S11": {
+    "expected_samples": 52000,
+    "raw_decoded_samples": 52224,
+    "ffmpeg_tail_delta_samples": 224,
+    "compared_samples": 52000,
+    "correlation": 0.9985120397713023,
+    "offset_samples": 0,
+    "peak": 0.8028751611709595
+  },
+  "S12": {
+    "expected_samples": 88000,
+    "raw_decoded_samples": 88064,
+    "ffmpeg_tail_delta_samples": 64,
+    "compared_samples": 88000,
+    "correlation": 0.9941119924188582,
+    "offset_samples": 0,
+    "peak": 0.817212700843811
+  },
+  "S13": {
+    "expected_samples": 212000,
+    "raw_decoded_samples": 211968,
+    "ffmpeg_tail_delta_samples": -32,
+    "compared_samples": 211968,
+    "correlation": 0.999276752028284,
+    "offset_samples": 0,
+    "peak": 0.8121289014816284
+  }
+}

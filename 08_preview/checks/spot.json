@@ -1,0 +1,57 @@
+{
+  "1": {
+    "shot": "S01",
+    "source": "S01_Reveal.blend",
+    "source_sha256": "b0e1d43c9973cc3449cd27299adee574f606c84b9ca5ddbf54e305266352a1d4",
+    "production_sha256": "5444ae6ce845169799e7eb0d57c3df5ef65d5078d040d26f00d642c029307fb4",
+    "rerender_sha256": "b91ceacbdd6a1d789d99e09ef8310d1e2b9307739dc112011faf178f917c26ac",
+    "mean_abs_8bit": 0.008727173320949078,
+    "rmse_8bit": 0.09341934323310852,
+    "max_diff_8bit": 1,
+    "fraction_over_eight": 0.0
+  },
+  "300": {
+    "shot": "S03",
+    "source": "S03_Flux.blend",
+    "source_sha256": "7da43181ee91faeacae1f5dac350a79ed5fdbd7d1700c9efbf9e00b9d7434909",
+    "production_sha256": "5f8f510bbf53c8e8448a12eab5214b05f56e0510043e5e4821cd6a4ce2106de5",
+    "rerender_sha256": "4ecbd463826aba4a1812e76b44578b153efaa23a622897a83218ef6d6bb595fa",
+    "mean_abs_8bit": 0.01251703966408968,
+    "rmse_8bit": 0.11187957972288132,
+    "max_diff_8bit": 1,
+    "fraction_over_eight": 0.0
+  },
+  "600": {
+    "shot": "S05",
+    "source": "S05_Unseal.blend",
+    "source_sha256": "40798d786363d3715e1866f2524fdfdecb3f905df4e84e10a21da61e3dab428a",
+    "production_sha256": "424e5096960dd795116eed4f5fac808a4e57884910b49b7b36cec379e8e67d48",
+    "rerender_sha256": "3546c7514f2c7e95f9e429eadeb8f59fb0c058e61da4cbc1a4fc116c65901df6",
+    "mean_abs_8bit": 0.011822434142231941,
+    "rmse_8bit": 0.10873101651668549,
+    "max_diff_8bit": 1,
+    "fraction_over_eight": 0.0
+  },
+  "810": {
+    "shot": "S07",
+    "source": "S07_Equilibrium.blend",
+    "source_sha256": "744cdc0296fc794baf1a19f830588feb06bfffa47dbafce5a41c8c93e9a6ee58",
+    "production_sha256": "ebae33faaa13d3dcc4a2022c185b8ad85c53e3f38c390945f8a3fcdd167c2726",
+    "rerender_sha256": "ce86a9cfcd1057ccc0d98f50e55383a3620e5062e6b45ffcc1144cca0587e88d",
+    "mean_abs_8bit": 0.008681681007146835,
+    "rmse_8bit": 0.09317553788423538,
+    "max_diff_8bit": 1,
+    "fraction_over_eight": 0.0
+  },
+  "1620": {
+    "shot": "S13",
+    "source": "S13_Flight.blend",
+    "source_sha256": "e3eef0f56b70877c298a0684045ee90727d636f967519a2a6508a260a9780848",
+    "production_sha256": "712f7de65b24e44f1ea55e89df8b340a1beacff06ab84b21a25d5a79220e8f65",
+    "rerender_sha256": "e54ceac77ee1f2b5cf21ec8b55e13d3ff13de5d33f0047583130bb209f94fabd",
+    "mean_abs_8bit": 0.007661072537302971,
+    "rmse_8bit": 0.0875275507569313,
+    "max_diff_8bit": 1,
+    "fraction_over_eight": 0.0
+  }
+}

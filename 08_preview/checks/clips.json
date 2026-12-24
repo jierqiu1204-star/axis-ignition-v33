@@ -1,0 +1,509 @@
+{
+  "S01": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "100",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "color_transfer": "iec61966-2-1",
+        "color_primaries": "bt709",
+        "r_frame_rate": "60/1",
+        "avg_frame_rate": "60/1",
+        "start_time": "0.000000",
+        "duration": "1.000000",
+        "nb_frames": "60"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "1",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "1.000000",
+        "nb_frames": "48"
+      }
+    ],
+    "format": {
+      "duration": "1.000000",
+      "size": "349066",
+      "bit_rate": "2792528"
+    }
+  },
+  "S02": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "100",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "color_transfer": "iec61966-2-1",
+        "color_primaries": "bt709",
+        "r_frame_rate": "60/1",
+        "avg_frame_rate": "60/1",
+        "start_time": "0.000000",
+        "duration": "2.000000",
+        "nb_frames": "120"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "1",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "2.000000",
+        "nb_frames": "95"
+      }
+    ],
+    "format": {
+      "duration": "2.000000",
+      "size": "1104038",
+      "bit_rate": "4416152"
+    }
+  },
+  "S03": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "100",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "color_transfer": "iec61966-2-1",
+        "color_primaries": "bt709",
+        "r_frame_rate": "60/1",
+        "avg_frame_rate": "60/1",
+        "start_time": "0.000000",
+        "duration": "2.166667",
+        "nb_frames": "130"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "1",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "2.166000",
+        "nb_frames": "103"
+      }
+    ],
+    "format": {
+      "duration": "2.166667",
+      "size": "1005649",
+      "bit_rate": "3713164"
+    }
+  },
+  "S04": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "100",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "color_transfer": "iec61966-2-1",
+        "color_primaries": "bt709",
+        "r_frame_rate": "60/1",
+        "avg_frame_rate": "60/1",
+        "start_time": "0.000000",
+        "duration": "2.666667",
+        "nb_frames": "160"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "1",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "2.666000",
+        "nb_frames": "126"
+      }
+    ],
+    "format": {
+      "duration": "2.666667",
+      "size": "714343",
+      "bit_rate": "2143028"
+    }
+  },
+  "S05": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "100",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "color_transfer": "iec61966-2-1",
+        "color_primaries": "bt709",
+        "r_frame_rate": "60/1",
+        "avg_frame_rate": "60/1",
+        "start_time": "0.000000",
+        "duration": "2.166667",
+        "nb_frames": "130"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "1",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "2.166000",
+        "nb_frames": "103"
+      }
+    ],
+    "format": {
+      "duration": "2.166667",
+      "size": "883156",
+      "bit_rate": "3260883"
+    }
+  },
+  "S06": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "100",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "color_transfer": "iec61966-2-1",
+        "color_primaries": "bt709",
+        "r_frame_rate": "60/1",
+        "avg_frame_rate": "60/1",
+        "start_time": "0.000000",
+        "duration": "2.250000",
+        "nb_frames": "135"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "1",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "2.250000",
+        "nb_frames": "107"
+      }
+    ],
+    "format": {
+      "duration": "2.250000",
+      "size": "1180332",
+      "bit_rate": "4196736"
+    }
+  },
+  "S07": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "100",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "color_transfer": "iec61966-2-1",
+        "color_primaries": "bt709",
+        "r_frame_rate": "60/1",
+        "avg_frame_rate": "60/1",
+        "start_time": "0.000000",
+        "duration": "3.333333",
+        "nb_frames": "200"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "1",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "3.333000",
+        "nb_frames": "158"
+      }
+    ],
+    "format": {
+      "duration": "3.333333",
+      "size": "926131",
+      "bit_rate": "2222714"
+    }
+  },
+  "S08": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "100",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "color_transfer": "iec61966-2-1",
+        "color_primaries": "bt709",
+        "r_frame_rate": "60/1",
+        "avg_frame_rate": "60/1",
+        "start_time": "0.000000",
+        "duration": "2.000000",
+        "nb_frames": "120"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "1",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "2.000000",
+        "nb_frames": "95"
+      }
+    ],
+    "format": {
+      "duration": "2.000000",
+      "size": "861195",
+      "bit_rate": "3444780"
+    }
+  },
+  "S09": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "100",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "color_transfer": "iec61966-2-1",
+        "color_primaries": "bt709",
+        "r_frame_rate": "60/1",
+        "avg_frame_rate": "60/1",
+        "start_time": "0.000000",
+        "duration": "0.583333",
+        "nb_frames": "35"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "1",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "0.583000",
+        "nb_frames": "29"
+      }
+    ],
+    "format": {
+      "duration": "0.583333",
+      "size": "228720",
+      "bit_rate": "3136733"
+    }
+  },
+  "S10": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "100",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "color_transfer": "iec61966-2-1",
+        "color_primaries": "bt709",
+        "r_frame_rate": "60/1",
+        "avg_frame_rate": "60/1",
+        "start_time": "0.000000",
+        "duration": "1.500000",
+        "nb_frames": "90"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "1",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "1.500000",
+        "nb_frames": "72"
+      }
+    ],
+    "format": {
+      "duration": "1.500000",
+      "size": "498682",
+      "bit_rate": "2659637"
+    }
+  },
+  "S11": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "100",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "color_transfer": "iec61966-2-1",
+        "color_primaries": "bt709",
+        "r_frame_rate": "60/1",
+        "avg_frame_rate": "60/1",
+        "start_time": "0.000000",
+        "duration": "1.083333",
+        "nb_frames": "65"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "1",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "1.083000",
+        "nb_frames": "52"
+      }
+    ],
+    "format": {
+      "duration": "1.083333",
+      "size": "405325",
+      "bit_rate": "2993170"
+    }
+  },
+  "S12": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "100",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "color_transfer": "iec61966-2-1",
+        "color_primaries": "bt709",
+        "r_frame_rate": "60/1",
+        "avg_frame_rate": "60/1",
+        "start_time": "0.000000",
+        "duration": "1.833333",
+        "nb_frames": "110"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "1",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "1.833000",
+        "nb_frames": "87"
+      }
+    ],
+    "format": {
+      "duration": "1.833333",
+      "size": "862770",
+      "bit_rate": "3764815"
+    }
+  },
+  "S13": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "100",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "color_transfer": "iec61966-2-1",
+        "color_primaries": "bt709",
+        "r_frame_rate": "60/1",
+        "avg_frame_rate": "60/1",
+        "start_time": "0.000000",
+        "duration": "4.416667",
+        "nb_frames": "265"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "1",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "4.416000",
+        "nb_frames": "209"
+      }
+    ],
+    "format": {
+      "duration": "4.416667",
+      "size": "1600396",
+      "bit_rate": "2898830"
+    }
+  }
+}
