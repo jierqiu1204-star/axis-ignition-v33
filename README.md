@@ -57,7 +57,7 @@
 blender -b --factory-startup --disable-autoexec -t 1 --python-exit-code 1 -P 08_preview/checks/reopen.py -- 5629
 ```
 
-分镜版按 shotlist.csv 读取全部 13 对工程，无需将单镜改名。详见 [实测命令及输出](08_preview/checks/复验实录.md) 和 [首尾矩阵表](08_preview/checks/endpoints.csv)。起飞后世界坐标与旋翼相位已变。六组装配位置按机身坐标核对。迁移验证采用同机异目录，未在第二台电脑上复测。
+分镜版按 shotlist.csv 读取全部 13 对工程，无需将单镜改名。详见 [实测命令及输出](08_preview/checks/复验实录.md)、[逐帧轴心及上盖表](08_preview/checks/axes.csv) 和 [首尾矩阵表](08_preview/checks/endpoints.csv)。起飞后世界坐标与旋翼相位已变。六组装配位置按机身坐标核对。迁移验证采用同机异目录，未在第二台电脑上复测。
 
 ## 核对与授权文件
 

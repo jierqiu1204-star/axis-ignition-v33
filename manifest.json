@@ -445,6 +445,8 @@
     "reopen": "08_preview/checks/reopen.py",
     "endpoints": "08_preview/checks/endpoints.csv",
     "raw": "08_preview/checks/复验实录.md",
+    "axes": "08_preview/checks/axes.csv",
+    "axis_test": "08_preview/checks/verify_axes.py",
     "pair_test": "08_preview/checks/pairs.json",
     "privacy": "08_preview/checks/privacy.json",
     "timing": "08_preview/checks/timing.json",
@@ -9329,6 +9331,11 @@
       "sha256": "0f8a8172ad547ebf213a60a8235ff2e81f986d12a87885c6ef4caf23f182db50"
     },
     {
+      "path": "08_preview/checks/axes.csv",
+      "bytes": 365105,
+      "sha256": "2f174e693ad4d746bb38a829f304f709113be76c31595274554231a11bb4d82a"
+    },
+    {
       "path": "08_preview/checks/check_files.py",
       "bytes": 1607,
       "sha256": "042f5a1d7d583d581bdf718754b004fca96a77f60a39310aa2e1c6d4cc5a0185"
@@ -9395,8 +9402,8 @@
     },
     {
       "path": "08_preview/checks/privacy.json",
-      "bytes": 589,
-      "sha256": "27476a8c54cd93937a191ab0223253305d8161a4e06ab04966222c1c1b73b5a5"
+      "bytes": 590,
+      "sha256": "77680b72c328431fdc16ed9547794ccef6fb88c971ef4c88d2ed1fd39c86e326"
     },
     {
       "path": "08_preview/checks/quality.json",
@@ -9449,6 +9456,11 @@
       "sha256": "f68e5b24da07ce3e85a411bc1ba4e2474ee4c71d6238a5d55b9b3078fb4511ba"
     },
     {
+      "path": "08_preview/checks/verify_axes.py",
+      "bytes": 2804,
+      "sha256": "c264e9fb706dbc7bfa35a5afedbf896263098c4ac9654b211f81f4b0b969915a"
+    },
+    {
       "path": "08_preview/checks/verify_fit.py",
       "bytes": 5817,
       "sha256": "c83aaa0dc348ccc73ebb2d32b4d595c1744f58d85f84e54bd465081e9ea21796"
@@ -9465,18 +9477,18 @@
     },
     {
       "path": "08_preview/checks/复验实录.md",
-      "bytes": 3796,
-      "sha256": "7ab58a6f357e0b2c442e42606a423c858547a2eced75bb68bad3f0cf0fb1399d"
+      "bytes": 4082,
+      "sha256": "f7b1dbe3350a7a991253f01c37372937b8fc32508de56bb1c718abc475b5d871"
     },
     {
       "path": "08_preview/checks/核对记录.md",
-      "bytes": 9007,
-      "sha256": "68062b6094f9abb67d05a4c6e370ff1163f0947ea5f2aed5e1d3403fa3fbbcaa"
+      "bytes": 9783,
+      "sha256": "29ceae28aa69a260c8a90a48c047d727bb7f626871141dcc5c8a0a84ac7afbfb"
     },
     {
       "path": "README.md",
-      "bytes": 7693,
-      "sha256": "a708d4e9961e9f9817a43060bc9c56338b66aaea70fcd8e0af55ce9dbc6c7fff"
+      "bytes": 7750,
+      "sha256": "09c8f9ff3b712196c0f4723ba1d6caa418e6a7dbcbe374c2fc30e47750e027f5"
     },
     {
       "path": "candidate.csv",
